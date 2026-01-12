@@ -16,6 +16,10 @@ import Orders from './components/Orders';
 import Wishlist from './components/Wishlist';
 import CategoriesOption from './components/CategoriesOption';
 
+
+
+
+
 function App() {
   const [user, setUser] = useState(null);
 
